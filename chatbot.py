@@ -21,6 +21,13 @@ while True:
     else:
         print("I see. Sometimes it's hard to put feelings into words.")
 
+    if mood == "okay" or mood == "bad":
+        joke_in = input("Can I tell you a joke to lighten up your mood? Y/N : ")
+        if joke_in.lower() == "y":
+            print("Why do programmers prefer dark mode? Because light attracts bugs!")
+        else:
+            print("Nevermind! If you need to hear the joke again, I'm here!")
+
     # Follow-up question for more interaction
     print("What is one thing you like to do in your free time?")
     hobby = input()
